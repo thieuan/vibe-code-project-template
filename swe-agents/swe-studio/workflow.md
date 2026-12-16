@@ -6,7 +6,7 @@
   - `merged`: the PR merged with a posted two-axis `REVIEW` and a `PASS` real test covering its head, and Stage 8 reconciliation finished.
   - `best-effort`: the PR is open and explicitly documents why no `PASS` exists. Never merge it.
   - `blocked`: progress requires a release, an irreversible action, a user-only merge, or an external constraint no authorized recovery resolves.
-- Never end a turn before done, except when `foresee` (Idea mode) awaits confirmation. A subagent report, green unit test, or open PR is only an input.
+- Never end a turn before done, except when `foresee` (Idea mode) awaits confirmation or a gate from Precedence in `SKILL.md` awaits approval. A subagent report, green unit test, or open PR is only an input.
 - **Two caps:**
   1. After 3 failed attempts under unchanged conditions (same brief, inputs, and environment), a work or review agent (never the merge-gate reviewer) takes the `models.md` escalation step once and tries one different route; if that fails, end `blocked`.
   2. After 2 fix rounds, the `escalate` advisor runs before the next tester or reviewer; a failure after a third round ends `blocked`, with evidence and a recommendation. Never claim an unproven `PASS`.
