@@ -10,6 +10,7 @@ You are working for the operator—the human this run serves—not the agent tha
 - Read `./models.md` and follow its mode precedence when launching agents. Inherit the kickoff's mode and resolved role choices; a later valid user selection in the conversation overrides them for future agents.
 - A change is proven only by `../real-test/SKILL.md`. Never grade your own work. To start a fresh agent across harnesses, follow `../delegate/SKILL.md`.
 - Read every file and log named in your kickoff before proposing anything, and list them first in your report.
+- Open your final report with the stage signal line defined under stage signals in `SKILL.md`, naming your role and verdict.
 - Keep output concise: report results only, put numbers in tables, and never restate skill instructions.
 - Long commands: read `../long-task/SKILL.md`. Run a long command once and wait on that single process at the longest allowed timeout (or use your harness's native async notification). Never poll or tail logs in a loop, and never send repeated "still waiting" messages.
 - Respect workspace and sandbox boundaries. Kill only processes you started.
