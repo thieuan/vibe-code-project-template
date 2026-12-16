@@ -77,6 +77,18 @@ Run unattended once told to proceed. For an idea or exploratory request, follow 
 
 Before planning a code change or reviewing a PR, follow `workflow.md`.
 
+## Stage signals
+
+Print one line at each transition, never on a timer: `[swe-studio] <n>/8 <Stage>.<event>.<detail>`.
+
+-Stage: 1 Request, 2 Triage, 3 Setup, 4 Implement, 5 Gating, 6 Proof, 7 Review, 8 Ship.
+-Event: `start`, `pass`, `fail`, `loop-back` (name the stage returned to and the end), `gate` (what approval is awaited and whose rule), `done` (`merge`, `best-effort`, or `blocked`).
+- Detail: the skill or agent now running and the counters from `workflow.md`, as `fix round x/2 • attemps x/3`.
+- A skipped stage prints `skip•<reason>`, so a missing number in the sequence never goes unexplained.
+- A child agent opens its final report with `[swe-studio] <n>/8 <role>.<verdict>; the parent echoes its as the stage's `pass` or `fail`.
+
+Example: `[swe-studio] 5/8 Gating • loop-back to 4/8 • probe-issue: startup +14% • fix rounds 1/2`.
+
 ## Report
 
 State `merged`, `best-effort`, or `blocked`. For `merged`, include the PR link/number, current-head review, real-test result, local `main` SHA, and any unfinished installation step. End with a `Caveats` line for anything unmeasured or unoptimized.
