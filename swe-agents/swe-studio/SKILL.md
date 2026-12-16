@@ -60,6 +60,15 @@ New agents and idle gaps start cold:
 - **Release**: anything external users receive (production deploy, app store, shared installer, published package). Always ask first.
 - **Best-effort PR**: a PR without a `PASS` real test covering its head. It must explicitly list what was tested, what was not, and how to test the rest. Never merge it.
 
+## Precedence
+
+Rank: the user's message this turn, then the project's `CLAUDE.md`/`AGENTS.md` /`GEMINI.md`, then this skill's default.
+
+- A project or user rule that requires a plan, approval, or a question first (for example "propose a plan, then wait") is a **gate**. Stop at the gate; once approved, run unattended to the end. `workflow.md` "Never end turn before done" binds only after the last gate.
+- Stricter wins: a project rule may add gates, never lift this skill's hard stop (release, destructive, deletion, force-push) or its never-scaled-down rules
+- Skipping a stage needs the user's explicit words; the run then ends `best-effort` and the Report names the skipped stage.
+- When a gate stopped the run, open the reply with the rule's source and the approval needed.
+
 ## Autonomy
 
 Run unattended once told to proceed. For an idea or exploratory request, follow Intent in `foresee`. Install missing local dev tools and fix environments where authorized. Stop before a release, destructive data deletion, or a force-push to a shared branch. Exhaust authorized recovery before reporting `blocked`, except where `workflow.md` caps fix rounds or a probe disproves the goal.
