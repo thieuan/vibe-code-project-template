@@ -1,4 +1,4 @@
-﻿Ported from mattpocock/skills resolving-merge-conflicts; reads as part of swe-studio.
+Ported from mattpocock/skills resolving-merge-conflicts; reads as part of swe-studio.
 
 # Merge conflicts
 

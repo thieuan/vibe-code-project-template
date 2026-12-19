@@ -1,4 +1,4 @@
-﻿Ported from mattpocock/skills codebase-design; reads as part of swe-studio.
+Ported from mattpocock/skills codebase-design; reads as part of swe-studio.
 
 # Deep-module design
 

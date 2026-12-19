@@ -1,4 +1,4 @@
-﻿Ported from mattpocock/skills domain-modeling; reads as part of swe-studio.
+Ported from mattpocock/skills domain-modeling; reads as part of swe-studio.
 
 # Domain docs
 

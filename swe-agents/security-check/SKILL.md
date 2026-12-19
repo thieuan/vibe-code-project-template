@@ -1,4 +1,4 @@
-﻿---
+---
 name: security-check
 description: Check a change for security flaws by attacking it in the user's own test environment. Use when a change touches auth, permissions, external input, secrets, dependencies, CI, or agents.
 ---

@@ -1,4 +1,4 @@
-﻿Ported from poteto-mode (pstack); reads as part of swe-studio.
+Ported from poteto-mode (pstack); reads as part of swe-studio.
 
 # Multi-phase or multi-PR plan
 

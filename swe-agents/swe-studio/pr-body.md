@@ -1,4 +1,4 @@
-﻿Ported from mattpocock/skills pr and poteto-mode (pstack); reads as part of swe-studio. The headings and rules are adapted from poteto-mode's, Caveats is added by swe-studio, and the visuals are from pr.
+Ported from mattpocock/skills pr and poteto-mode (pstack); reads as part of swe-studio. The headings and rules are adapted from poteto-mode's, Caveats is added by swe-studio, and the visuals are from pr.
 
 <!-- Summary visuals adapted from Dex Horthy's show-me skill: https://github.com/humanlayer/skills (plugins/show-me) -->
 

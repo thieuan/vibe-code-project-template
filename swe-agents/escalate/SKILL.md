@@ -1,4 +1,4 @@
-﻿---
+---
 name: escalate
 description: Keep fixes at the cause and get a read-only second opinion from a fresh subagent. Use before changing frozen behavior, before compensating for a known cause, before adding a second mechanism, or after a second bug in new code.
 ---

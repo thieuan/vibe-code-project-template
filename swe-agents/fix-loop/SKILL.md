@@ -1,4 +1,4 @@
-﻿---
+---
 name: fix-loop
 description: Use before the first edit of a code change, after its plan if any, when the work adds a new mechanism, and before the first real test or a user hand test.
 ---

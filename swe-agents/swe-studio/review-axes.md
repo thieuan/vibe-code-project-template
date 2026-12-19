@@ -1,4 +1,4 @@
-﻿Ported from mattpocock/skills code-review; reads as part of swe-studio.
+Ported from mattpocock/skills code-review; reads as part of swe-studio.
 
 # Two-axis review
 
