@@ -2,6 +2,18 @@
   "entries": [
     {
       "path": "swe-agents"
+    },
+    {
+      "path": "mattpocock/skills/engineering"
+    },
+    {
+      "path": "mattpocock/skills/productivity"
+    },
+    {
+      "path": "mattpocock/skills/misc"
+    },
+    {
+      "path": "mattpocock/skills/in-progress"
     }
   ]
 }
